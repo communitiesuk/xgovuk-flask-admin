@@ -24,7 +24,7 @@
   {% endif %}
 
   <select
-    class="govuk-select{% if params.errorMessage %}govuk-select--error{% endif %}"
+    class="govuk-select{% if params.errorMessage %} govuk-select--error{% endif %}"
     id="{{ params.id }}"
     name="{{ params.name }}"
     {% if params.multiple %}multiple{% endif %}

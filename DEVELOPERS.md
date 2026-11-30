@@ -49,11 +49,12 @@ These assets are compiled using Vite; `npm run build`
 
 There is a publishing workflow set up through GitHub actions. To do a release:
 
-- Use `uv version <new version #>` to update the xgovuk-flask-admin's version
-- Create a changelog entry in CHANGELOG.md recording breaking changes, new features, bug fixes, etc.
-- Commit and push this change on a branch `release/v<x.y.z>` to GitHub. Open a PR.
-- Once CI tests are green, create a tag for that commit in git: `git tag v<x.y.z>`.
-- Push it to GitHub and the publishing workflow will build the distribution and prepare a GitHub release.
-- Update the release notes in GitHub.
-- Manually approve the publishing workflow to push the release to PyPi.
-- Publish the GitHub release note.
+1. Use `uv version <new version #>` to update the xgovuk-flask-admin's version
+2. Create a changelog entry in CHANGELOG.md recording breaking changes, new features, bug fixes, etc.
+3. Commit and push this change on a branch `release/v<x.y.z>` to GitHub. Open a PR.
+4. Once CI tests are green, create a tag for that commit in git: `git tag v<x.y.z>`.
+5. Push it to GitHub and the publishing workflow will build the distribution and prepare a GitHub release.
+6. Update the release notes in GitHub.
+7. Manually approve the publishing workflow to push the release to PyPi.
+8. Merge the release PR
+9. Publish the GitHub release note.

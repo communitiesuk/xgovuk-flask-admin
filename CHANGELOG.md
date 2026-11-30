@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0
+
+- Updating GOV.UK frontend to v6.6.0, MOJ frontend to 12.0.0 and govuk-frontend-jinja to >=4.1.0
+- Using the new `govukGenericHeader` component instead of `govukHeader`, and the `header` block becomes `govukHeader`
+- `beforeContent` blocks changed to `containerStart`, as per the GOV.UK frontend updates.
+
 ## 0.1.5
 
 - Split header into two blocks in base template, to allow just overriding govukHeader

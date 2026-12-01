@@ -6,7 +6,7 @@ patterns from the great [GOV.UK Design System](https://design-system.service.gov
 
 ## Demo
 
-![Image](https://github.com/user-attachments/assets/3592c49b-2d2c-44e9-8f49-bc52826c7373)
+![Image](https://github.com/user-attachments/assets/62d6321f-6852-414d-a5a1-f96ea623bd71)
 
 ## How to integrate with Flask-Admin
 
@@ -192,10 +192,11 @@ The latest release of `xgovuk-flask-admin` will generally track the latest relea
 
 | Package              | GOV.UK Frontend | govuk-frontend-jinja | govuk-frontend-wtf |
 |----------------------|-----------------|----------------------|--------------------|
+| >=0.2.1             | 6.6.0          | 4.10.0               | 3.2.0              |
 | >=0.1.0              | 5.13.0          | 3.9.0                | 3.2.0              |
 | < 0.1.0              | 5.12.0          | 3.8.0                | 3.2.0              |
 
-`xgovuk-flask-admin` uses `govuk-colour("purple")` as its brand colour on the (somewhat unfounded/unresearched) belief
+`xgovuk-flask-admin` uses `#912b88` (purple) as its brand colour on the (somewhat unfounded/unresearched) belief
 that this isn't a colour used for branding in many places, so it's broadly "available". Given it will be unfamiliar, it
 visually signifies that you're in an unusual (read: privileged) interface. Because we pre-compile assets, we need to
 choose **some** colour, and I wanted to avoid black, GOV.UK blue, or common brands. Please comment on https://github.

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.2
+- Fixing a bug in the select-with-search component whereby css classes were not properly applied (caused by removal of a space during formatting).
+
 ## 0.2.1
 
 - Updating GOV.UK frontend to v6.6.0, MOJ frontend to 12.0.0 and govuk-frontend-jinja to >=4.1.0
